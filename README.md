@@ -26,7 +26,7 @@ The MusCup uses a unique reverse-position scoring system designed to reward high
 In real-world Formula 1, a driver who crashes on the final lap is often still "Classified" with a numerical finish (e.g., 18th place). **The MusCup does not reward crashes.** The ingestion script utilizes a Strict DNF protocol: if a driver's official status is anything other than "Finished" or "+[X] Lap", they are scored as a hard DNF and receive **0 points**.
 
 ## ✨ Key Features
-* **Automated Data Ingestion:** A GitHub Actions cron job automatically pings the Jolpica/Ergast API daily to fetch the latest sprint and race results.
+* **Automated Data Ingestion:** A GitHub Actions cron job automatically pings the Jolpica/Ergast API every Monday (12:00 UTC) to fetch the latest Grand Prix race results (Sprint races are intentionally excluded) and reconcile any retroactive FIA classification changes.
 * **Seat-Inheritance Protocol:** The app tracks *seats*, not just names. If a team uses a reserve/substitute driver for a weekend, the script automatically executes a mid-season swap, ensuring the points correctly route to the player who owns that team's seat.
 * **Monte Carlo Projections:** A predictive engine runs 1,000 statistical simulations of the remaining races based on current driver averages to project ultimate championship win probabilities.
 * **Interactive Data Visualization:** Features Plotly-powered, color-coordinated line charts tracking both Player points progression and the Top 5 overall drivers across the season.
