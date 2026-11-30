@@ -88,9 +88,14 @@ def ingest_latest_race():
     existing_df, csv_sha = fetch_file_from_github(RESULTS_PATH, is_json=False)
     enriched_cols = ["grid", "quali_pos", "status"]
     if not existing_df.empty:
+        existing_df["position"] = existing_df["position"].astype("object")
         for col in enriched_cols:
             if col not in existing_df.columns:
-                existing_df[col] = pd.NA
+                existing_df[col] = pd.Series([pd.NA] * len(existing_df), dtype="object")
+            elif col == "status":
+                existing_df[col] = existing_df[col].astype("object")
+            else:
+                existing_df[col] = existing_df[col].astype("object")
 
     all_new_results = []
     config_updated = False

@@ -3,13 +3,11 @@ import pandas as pd
 import numpy as np
 import json
 import plotly.express as px
-import plotly.graph_objects as go
 
 from analytics import (
     LEAGUE_OWNERS,
     TOTAL_SEASON_ROUNDS,
     aggregate_team_analytics,
-    compute_points,
     compute_seat_analytics,
     enrich_results,
     has_grid_data,
@@ -90,6 +88,18 @@ def load_data():
     except Exception as e:
         st.error(f"Error loading data: {e}")
         return None, pd.DataFrame()
+
+
+@st.cache_data(ttl=60)
+def cached_monte_carlo(enriched_df: pd.DataFrame, config: dict, num_simulations: int, recency_weight: float):
+    return run_monte_carlo_simulation(
+        enriched_df,
+        config,
+        total_rounds=TOTAL_SEASON_ROUNDS,
+        num_simulations=num_simulations,
+        recency_weight=recency_weight,
+        recent_window=5,
+    )
 
 
 # --- UI & DASHBOARD ---
@@ -317,7 +327,7 @@ if config_data and not results_data.empty:
 
         # --- SECTION 1: Expected Points vs Actual (xPts) ---
         st.subheader("1. Expected Points (from Grid) vs. Actual Points")
-        if grid_ready and team_df["total_x_pts"].notna().any():
+        if grid_ready and not headline_df.empty and headline_df["total_x_pts"].notna().any():
             x_chart_df = headline_df[[group_col, "total_pts", "total_x_pts"]].melt(
                 id_vars=group_col,
                 value_vars=["total_x_pts", "total_pts"],
@@ -350,7 +360,7 @@ if config_data and not results_data.empty:
                     "Expected Pts (xPts)": "{:.0f}",
                     "Δ vs Grid (xPts)": "{:+.0f}",
                     "Avg Pos Gained": "{:+.2f}",
-                }),
+                }, na_rep="—"),
                 hide_index=True,
                 use_container_width=True
             )
@@ -361,7 +371,7 @@ if config_data and not results_data.empty:
 
         # --- SECTION 2: Pre-Season Baseline (Round 1 Qualifying) vs Current Pace ---
         st.subheader("2. Pre-Season Baseline (Round 1 Qualifying) vs. Current Pace")
-        if (quali_ready or grid_ready) and headline_df["vs_preseason_per_race"].notna().any():
+        if (quali_ready or grid_ready) and not headline_df.empty and headline_df["vs_preseason_per_race"].notna().any():
             pre_df = headline_df.sort_values("vs_preseason_per_race", ascending=True).copy()
             pre_df["Direction"] = np.where(pre_df["vs_preseason_per_race"] >= 0, "Beating Pre-Season", "Below Pre-Season")
             fig_pre = px.bar(
@@ -386,38 +396,48 @@ if config_data and not results_data.empty:
         col_mom1, col_mom2 = st.columns([3, 2])
         with col_mom1:
             scatter_df = seat_df.copy()
-            color_arg = "owner" if is_owner_view else "team"
-            cmap = (
-                {k: v["color"] for k, v in PLAYER_FORMAT.items()}
-                if is_owner_view
-                else TEAM_COLORS
-            )
-            fig_mom = px.scatter(
-                scatter_df,
-                x="avg_pts",
-                y="recent_avg",
-                color=color_arg,
-                text="current_driver",
-                color_discrete_map=cmap,
-                hover_data={"avg_pts": ":.1f", "recent_avg": ":.1f", "momentum": ":+.1f", "dnf_rate": ":.1f"},
-                labels={
-                    "avg_pts": "Season Avg (Pts/Race)",
-                    "recent_avg": f"Last {recent_window} Races Avg (Pts/Race)",
-                    "owner": "Owner",
-                    "team": "Constructor"
-                }
-            )
-            max_axis = max(22.0, float(scatter_df[["avg_pts", "recent_avg"]].max().max()) + 1.0)
-            fig_mom.add_shape(
-                type="line", x0=0, y0=0, x1=max_axis, y1=max_axis,
-                line=dict(color="#94A3B8", dash="dash")
-            )
-            fig_mom.update_traces(textposition="top center", marker=dict(size=10))
-            fig_mom.update_layout(
-                height=440,
-                legend=dict(orientation="h", yanchor="top", y=-0.18, xanchor="center", x=0.5, title=None)
-            )
-            st.plotly_chart(fig_mom, use_container_width=True)
+            if not scatter_df.empty:
+                scatter_df["short_label"] = scatter_df["current_driver"].apply(lambda s: str(s).split()[-1])
+                color_arg = "owner" if is_owner_view else "team"
+                cmap = (
+                    {k: v["color"] for k, v in PLAYER_FORMAT.items()}
+                    if is_owner_view
+                    else TEAM_COLORS
+                )
+                fig_mom = px.scatter(
+                    scatter_df,
+                    x="avg_pts",
+                    y="recent_avg",
+                    color=color_arg,
+                    text="short_label",
+                    hover_name="current_driver",
+                    color_discrete_map=cmap,
+                    hover_data={
+                        "short_label": False,
+                        "avg_pts": ":.1f",
+                        "recent_avg": ":.1f",
+                        "momentum": ":+.1f",
+                        "dnf_rate": ":.1f",
+                    },
+                    labels={
+                        "avg_pts": "Season Avg (Pts/Race)",
+                        "recent_avg": f"Last {recent_window} Races Avg (Pts/Race)",
+                        "owner": "Owner",
+                        "team": "Constructor"
+                    }
+                )
+                max_val = float(scatter_df[["avg_pts", "recent_avg"]].max().max())
+                max_axis = max(22.0, (max_val + 1.0) if pd.notna(max_val) else 22.0)
+                fig_mom.add_shape(
+                    type="line", x0=0, y0=0, x1=max_axis, y1=max_axis,
+                    line=dict(color="#94A3B8", dash="dash")
+                )
+                fig_mom.update_traces(textposition="top center", marker=dict(size=10))
+                fig_mom.update_layout(
+                    height=440,
+                    legend=dict(orientation="h", yanchor="top", y=-0.18, xanchor="center", x=0.5, title=None)
+                )
+                st.plotly_chart(fig_mom, use_container_width=True)
 
         with col_mom2:
             mom_table = headline_df[[group_col, "avg_pts_per_race", "recent_avg_per_race", "momentum_per_race"]].copy()
@@ -430,7 +450,7 @@ if config_data and not results_data.empty:
                     "Season Avg/Race": "{:.1f}",
                     f"Last {recent_window} Avg/Race": "{:.1f}",
                     "Momentum": "{:+.1f}",
-                }),
+                }, na_rep="—"),
                 hide_index=True,
                 use_container_width=True
             )
@@ -486,7 +506,7 @@ if config_data and not results_data.empty:
             fmt_rel = {"DNFs": "{:.0f}", "DNF Rate (%)": "{:.1f}%"}
             if "Est. xPts Lost" in rel_table.columns:
                 fmt_rel["Est. xPts Lost"] = "{:.0f}"
-            st.dataframe(rel_table.style.format(fmt_rel), hide_index=True, use_container_width=True)
+            st.dataframe(rel_table.style.format(fmt_rel, na_rep="—"), hide_index=True, use_container_width=True)
 
         st.divider()
 
@@ -567,13 +587,11 @@ if config_data and not results_data.empty:
         with mc_ctrl2:
             num_simulations = st.selectbox("Simulations", options=[1000, 2000, 5000], index=1)
 
-        mc_out = run_monte_carlo_simulation(
+        mc_out = cached_monte_carlo(
             enriched_results,
             config_data,
-            total_rounds=TOTAL_SEASON_ROUNDS,
             num_simulations=num_simulations,
             recency_weight=recency_weight,
-            recent_window=5,
         )
 
         if mc_out["remaining_races"] > 0:
@@ -598,15 +616,16 @@ if config_data and not results_data.empty:
                 win_df = win_df[win_df["Win Probability (%)"] > 0]
                 win_df["Player"] = win_df["Player"].apply(format_player)
 
-                fig_pie = px.pie(
-                    win_df,
-                    names="Player",
-                    values="Win Probability (%)",
-                    hole=0.4,
-                    color="Player",
-                    color_discrete_map=pie_color_map
-                )
-                st.plotly_chart(fig_pie, use_container_width=True)
+                if not win_df.empty:
+                    fig_pie = px.pie(
+                        win_df,
+                        names="Player",
+                        values="Win Probability (%)",
+                        hole=0.4,
+                        color="Player",
+                        color_discrete_map=pie_color_map
+                    )
+                    st.plotly_chart(fig_pie, use_container_width=True)
 
             with col_sim2:
                 st.subheader("Finish Position Probability Matrix")
@@ -618,7 +637,7 @@ if config_data and not results_data.empty:
                         "2nd (%)": "{:.1f}%",
                         "3rd (%)": "{:.1f}%",
                         "4th (%)": "{:.1f}%",
-                    }),
+                    }, na_rep="—"),
                     hide_index=True,
                     use_container_width=True
                 )
@@ -634,7 +653,7 @@ if config_data and not results_data.empty:
                         "P50 (Median)": "{:.0f}",
                         "P90 (Ceiling)": "{:.0f}",
                         "Win Probability (%)": "{:.1f}%",
-                    }),
+                    }, na_rep="—"),
                     hide_index=True,
                     use_container_width=True
                 )
