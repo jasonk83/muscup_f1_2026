@@ -67,7 +67,8 @@ def ingest_latest_race():
     
     existing_df, csv_sha = fetch_file_from_github(RESULTS_PATH, is_json=False)
     all_new_results = []
-    updates_made = False
+    config_updated = False
+    results_updated = False
 
     for round_num in range(1, 25):
         time.sleep(1) 
@@ -84,14 +85,10 @@ def ingest_latest_race():
         round_id = int(race["round"])
         race_id = race["raceName"].lower().replace(" ", "_")
         
-        historical_rounds = [h.get("round") for h in config.get("history", [])]
-        if round_id in historical_rounds:
-            continue
-            
-        print(f"Catching up Round {round_id}: {race_id}")
-        updates_made = True
+        historical_rounds = {int(h.get("round")) for h in config.get("history", []) if h.get("round") is not None}
         
         team_drivers = {}
+        api_positions_by_driver = {}
         for r in race.get("Results", []):
             driver_name = f"{r['Driver']['givenName']} {r['Driver']['familyName']}"
             last_name = r['Driver']['familyName']
@@ -106,12 +103,32 @@ def ingest_latest_race():
             else:
                 position = "DNF"
                 
+            api_positions_by_driver[driver_name] = str(position)
             team_drivers.setdefault(team_key, []).append({
                 "driver_name": driver_name,
                 "last_name": last_name,
                 "position": position,
                 "team_name": team_name
             })
+
+        if round_id in historical_rounds:
+            # Reconcile any retroactive FIA classification changes (e.g. post-race appeals)
+            if not existing_df.empty:
+                round_mask = existing_df["round"] == round_id
+                for idx, row in existing_df[round_mask].iterrows():
+                    drv = row["driver"]
+                    if drv in api_positions_by_driver:
+                        new_pos = api_positions_by_driver[drv]
+                        old_pos = str(row["position"])
+                        if old_pos != new_pos:
+                            print(f"  -> Retroactive update R{round_id} ({race_id}): {drv} {old_pos} -> {new_pos}")
+                            existing_df.at[idx, "position"] = new_pos
+                            results_updated = True
+            continue
+            
+        print(f"Catching up Round {round_id}: {race_id}")
+        config_updated = True
+        results_updated = True
 
         for team_key, drivers_list in team_drivers.items():
             team_seats = sorted([k for k in config["seats"].keys() if k.startswith(team_key + "_")])
@@ -155,10 +172,14 @@ def ingest_latest_race():
                 "driver": seat_data["current_driver"]
             })
             
-    if updates_made:
-        new_results_df = pd.DataFrame(all_new_results)
-        final_df = pd.concat([existing_df, new_results_df], ignore_index=True) if not existing_df.empty else new_results_df
+    if config_updated:
         push_file_to_github(CONFIG_PATH, json.dumps(config, indent=2), config_sha, "Ingested configurations")
+    if results_updated:
+        if all_new_results:
+            new_results_df = pd.DataFrame(all_new_results)
+            final_df = pd.concat([existing_df, new_results_df], ignore_index=True) if not existing_df.empty else new_results_df
+        else:
+            final_df = existing_df
         push_file_to_github(RESULTS_PATH, final_df.to_csv(index=False), csv_sha, "Appended race results")
         print("Catch-up complete!")
 

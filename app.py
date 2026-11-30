@@ -31,16 +31,21 @@ TEAM_COLORS = {
     "Mercedes": "#00D2BE",
     "McLaren": "#FF8000",
     "Ferrari": "#DC0000",
+    "Red Bull": "#3671C6",
     "Red Bull Racing": "#3671C6",
     "Williams": "#005AFF",
     "Alpine": "#FF87BC",
+    "Alpine F1 Team": "#FF87BC",
     "Haas F1 Team": "#E6002B",
+    "Audi": "#00E701",
     "Kick Sauber": "#00E701",
     "Sauber": "#00E701",
     "Aston Martin": "#229971",
     "RB": "#6692FF",
+    "RB F1 Team": "#6692FF",
     "Racing Bulls": "#6692FF",
-    "Cadillac": "#FFB81C" 
+    "Cadillac": "#FFB81C",
+    "Cadillac F1 Team": "#FFB81C"
 }
 
 # Used to differentiate Seat 2 drivers on the line charts
@@ -48,16 +53,21 @@ TEAM_SECONDARY_COLORS = {
     "Mercedes": "#000000",       # Black
     "McLaren": "#000000",        # Black
     "Ferrari": "#FFC000",        # Yellow
+    "Red Bull": "#FCD700",       # Yellow
     "Red Bull Racing": "#FCD700",# Yellow
     "Williams": "#00A0DE",       # Light Blue
     "Alpine": "#0050BA",         # Dark Blue
+    "Alpine F1 Team": "#0050BA", # Dark Blue
     "Haas F1 Team": "#FFFFFF",   # White
+    "Audi": "#000000",           # Black
     "Kick Sauber": "#000000",    # Black
     "Sauber": "#000000",         # Black
     "Aston Martin": "#D0FE1D",   # Lime
     "RB": "#FFFFFF",             # White
+    "RB F1 Team": "#FFFFFF",     # White
     "Racing Bulls": "#FFFFFF",   # White
-    "Cadillac": "#000000"        # Black
+    "Cadillac": "#000000",       # Black
+    "Cadillac F1 Team": "#000000"# Black
 }
 
 PLAYER_FORMAT = {
@@ -91,11 +101,21 @@ def compute_points(position):
         return 0
 
 def process_standings(config, results):
-    # Map drivers to their owners based on the config
-    driver_owner = {seat_data["current_driver"]: seat_data["player_owner"] for seat_id, seat_data in config["seats"].items()}
-    
+    # Map (round, driver) -> seat_id from seat history so mid-season swaps retain seat ownership
+    seat_owner = {seat_id: seat_data["player_owner"] for seat_id, seat_data in config["seats"].items()}
+    current_driver_seat = {seat_data["current_driver"]: seat_id for seat_id, seat_data in config["seats"].items()}
+    history_seat = {
+        (int(h["round"]), h["driver"]): h["seat_id"]
+        for h in config.get("history", [])
+        if h.get("round") is not None and h.get("driver") and h.get("seat_id")
+    }
+
     results["points"] = results["position"].apply(compute_points)
-    results["owner"] = results["driver"].map(driver_owner).fillna("Unassigned")
+    results["seat_id"] = results.apply(
+        lambda row: history_seat.get((int(row["round"]), row["driver"]), current_driver_seat.get(row["driver"])),
+        axis=1
+    )
+    results["owner"] = results["seat_id"].map(seat_owner).fillna("Unassigned")
     
     # Player Standings
     standings = results.groupby("owner")["points"].sum().reset_index()
@@ -214,7 +234,14 @@ if config_data and not results_data.empty:
 
         # 4. Driver Breakdown Table
         st.subheader("Complete Driver Breakdown")
-        driver_totals = processed_results.groupby(["driver", "team"])["points"].sum().reset_index()
+        driver_totals = (
+            processed_results.groupby("driver")
+            .agg(
+                team=("team", lambda s: " / ".join(dict.fromkeys(s))),
+                points=("points", "sum")
+            )
+            .reset_index()
+        )
         driver_totals = driver_totals.sort_values(by="points", ascending=False).reset_index(drop=True)
         driver_totals.index += 1
         driver_totals.rename(columns={"driver": "Driver", "team": "Team", "points": "Total Points"}, inplace=True)
@@ -225,32 +252,34 @@ if config_data and not results_data.empty:
         st.header("Rest-of-Season Projections")
         st.write("Simulating the remaining races based on current season performance...")
         
+        TOTAL_SEASON_ROUNDS = 23  # 2026 F1 calendar has 23 rounds (Saudi Arabian GP cancelled)
         completed_rounds = processed_results["round"].nunique()
-        remaining_races = max(0, 24 - completed_rounds)
+        remaining_races = max(0, TOTAL_SEASON_ROUNDS - completed_rounds)
         
         if remaining_races > 0:
-            driver_stats = processed_results.groupby("driver")["points"].agg(['mean']).reset_index()
-            drivers = driver_stats["driver"].tolist()
-            weights = driver_stats["mean"].tolist()
+            # Simulate only the 22 active seats using each seat's season-long average points
+            active_seats = list(config_data["seats"].keys())
+            seat_means = processed_results.groupby("seat_id")["points"].mean().to_dict()
+            weights = [seat_means.get(seat_id, 0.0) for seat_id in active_seats]
             
             # Safe Probability Normalization
-            weights = np.array(weights) + 0.01 
+            weights = np.array(weights, dtype=float) + 0.01 
             prob_dist = weights / weights.sum()
             prob_dist = prob_dist / prob_dist.sum() 
             
             num_simulations = 1000
             simulation_results = []
-            driver_owner_map = {seat_data["current_driver"]: seat_data["player_owner"] for seat_id, seat_data in config_data["seats"].items()}
+            seat_owner_map = {seat_id: seat_data["player_owner"] for seat_id, seat_data in config_data["seats"].items()}
             
             progress_bar = st.progress(0)
             for i in range(num_simulations):
                 sim_scores = {p: 0 for p in ["Chief", "Carly", "Stuebe", "Kennedy", "Unassigned"]}
                 
                 for _ in range(remaining_races):
-                    simmed_finish = np.random.choice(drivers, size=len(drivers), replace=False, p=prob_dist)
-                    for pos, driver in enumerate(simmed_finish):
+                    simmed_finish = np.random.choice(active_seats, size=len(active_seats), replace=False, p=prob_dist)
+                    for pos, seat_id in enumerate(simmed_finish):
                         points_awarded = max(0, 22 - pos)
-                        owner = driver_owner_map.get(driver, "Unassigned")
+                        owner = seat_owner_map.get(seat_id, "Unassigned")
                         sim_scores[owner] += points_awarded
                         
                 simulation_results.append(sim_scores)
