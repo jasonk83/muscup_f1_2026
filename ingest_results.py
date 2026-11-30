@@ -59,13 +59,44 @@ def push_file_to_github(path, content_str, sha, message):
         payload["sha"] = sha
     requests.put(url, json=payload, headers=HEADERS)
 
+def fetch_qualifying_positions(round_num):
+    """Fetch official qualifying positions for a given round from Jolpica API."""
+    try:
+        q_url = f"https://api.jolpi.ca/ergast/f1/current/{round_num}/qualifying.json"
+        res = requests.get(q_url, timeout=15)
+        if res.status_code != 200:
+            return {}
+        races = res.json().get("MRData", {}).get("RaceTable", {}).get("Races", [])
+        if not races:
+            return {}
+        quali_map = {}
+        for q in races[0].get("QualifyingResults", []):
+            d_name = f"{q['Driver']['givenName']} {q['Driver']['familyName']}"
+            pos_val = q.get("position")
+            if pos_val is not None:
+                quali_map[d_name] = int(float(pos_val))
+        return quali_map
+    except Exception:
+        return {}
+
 def ingest_latest_race():
-    print("Starting Jolpica API ingestion sequence with Seat-Inheritance...")
+    print("Starting Jolpica API ingestion sequence with Seat-Inheritance & Analytics Enrichment...")
     config, config_sha = fetch_file_from_github(CONFIG_PATH, is_json=True)
     if not config:
         sys.exit(1)
     
     existing_df, csv_sha = fetch_file_from_github(RESULTS_PATH, is_json=False)
+    enriched_cols = ["grid", "quali_pos", "status"]
+    if not existing_df.empty:
+        existing_df["position"] = existing_df["position"].astype("object")
+        for col in enriched_cols:
+            if col not in existing_df.columns:
+                existing_df[col] = pd.Series([pd.NA] * len(existing_df), dtype="object")
+            elif col == "status":
+                existing_df[col] = existing_df[col].astype("object")
+            else:
+                existing_df[col] = existing_df[col].astype("object")
+
     all_new_results = []
     config_updated = False
     results_updated = False
@@ -73,7 +104,7 @@ def ingest_latest_race():
     for round_num in range(1, 25):
         time.sleep(1) 
         api_url = f"https://api.jolpi.ca/ergast/f1/current/{round_num}/results.json"
-        response = requests.get(api_url)
+        response = requests.get(api_url, timeout=15)
         if response.status_code != 200:
             break
             
@@ -86,9 +117,19 @@ def ingest_latest_race():
         race_id = race["raceName"].lower().replace(" ", "_")
         
         historical_rounds = {int(h.get("round")) for h in config.get("history", []) if h.get("round") is not None}
+
+        # Check if we need qualifying data (either new round or missing quali_pos in existing_df)
+        need_quali = round_id not in historical_rounds
+        if not need_quali and not existing_df.empty:
+            round_rows = existing_df[existing_df["round"] == round_id]
+            if round_rows["quali_pos"].isna().any():
+                need_quali = True
+        quali_map = fetch_qualifying_positions(round_num) if need_quali else {}
+        if need_quali:
+            time.sleep(0.5)
         
         team_drivers = {}
-        api_positions_by_driver = {}
+        api_meta_by_driver = {}
         for r in race.get("Results", []):
             driver_name = f"{r['Driver']['givenName']} {r['Driver']['familyName']}"
             last_name = r['Driver']['familyName']
@@ -96,33 +137,59 @@ def ingest_latest_race():
             team_key = get_team_key(team_name)
             
             # --- STRICT DNF ENFORCEMENT ---
-            status = str(r.get("status", "")).strip().lower()
-            if "lap" in status or status == "finished":
+            raw_status = str(r.get("status", "")).strip()
+            status_lower = raw_status.lower()
+            if "lap" in status_lower or status_lower == "finished":
                 pos_val = r.get("position")
                 position = int(float(pos_val)) if pos_val else "DNF"
             else:
                 position = "DNF"
-                
-            api_positions_by_driver[driver_name] = str(position)
+
+            grid_raw = r.get("grid")
+            try:
+                grid_val = int(float(grid_raw)) if grid_raw is not None and str(grid_raw).strip() != "" else None
+            except Exception:
+                grid_val = None
+
+            quali_val = quali_map.get(driver_name)
+
+            api_meta_by_driver[driver_name] = {
+                "position": str(position),
+                "grid": grid_val,
+                "quali_pos": quali_val,
+                "status": raw_status
+            }
             team_drivers.setdefault(team_key, []).append({
                 "driver_name": driver_name,
                 "last_name": last_name,
                 "position": position,
-                "team_name": team_name
+                "team_name": team_name,
+                "grid": grid_val,
+                "quali_pos": quali_val,
+                "status": raw_status
             })
 
         if round_id in historical_rounds:
-            # Reconcile any retroactive FIA classification changes (e.g. post-race appeals)
+            # Reconcile retroactive FIA position changes and backfill grid/quali_pos/status
             if not existing_df.empty:
                 round_mask = existing_df["round"] == round_id
                 for idx, row in existing_df[round_mask].iterrows():
                     drv = row["driver"]
-                    if drv in api_positions_by_driver:
-                        new_pos = api_positions_by_driver[drv]
+                    if drv in api_meta_by_driver:
+                        meta = api_meta_by_driver[drv]
                         old_pos = str(row["position"])
-                        if old_pos != new_pos:
-                            print(f"  -> Retroactive update R{round_id} ({race_id}): {drv} {old_pos} -> {new_pos}")
-                            existing_df.at[idx, "position"] = new_pos
+                        if old_pos != meta["position"]:
+                            print(f"  -> Retroactive update R{round_id} ({race_id}): {drv} {old_pos} -> {meta['position']}")
+                            existing_df.at[idx, "position"] = meta["position"]
+                            results_updated = True
+                        if pd.isna(row["grid"]) and meta["grid"] is not None:
+                            existing_df.at[idx, "grid"] = meta["grid"]
+                            results_updated = True
+                        if pd.isna(row["quali_pos"]) and meta["quali_pos"] is not None:
+                            existing_df.at[idx, "quali_pos"] = meta["quali_pos"]
+                            results_updated = True
+                        if (pd.isna(row["status"]) or str(row["status"]).strip() == "") and meta["status"]:
+                            existing_df.at[idx, "status"] = meta["status"]
                             results_updated = True
             continue
             
@@ -144,7 +211,10 @@ def ingest_latest_race():
                         all_new_results.append({
                             "race_id": race_id, "round": round_id, 
                             "driver": d_info["driver_name"], "team": d_info["team_name"], 
-                            "position": d_info["position"]
+                            "position": d_info["position"],
+                            "grid": d_info["grid"],
+                            "quali_pos": d_info["quali_pos"],
+                            "status": d_info["status"]
                         })
                         break
                 if not placed:
@@ -162,7 +232,10 @@ def ingest_latest_race():
                     all_new_results.append({
                         "race_id": race_id, "round": round_id, 
                         "driver": new_d_info["driver_name"], "team": new_d_info["team_name"], 
-                        "position": new_d_info["position"]
+                        "position": new_d_info["position"],
+                        "grid": new_d_info["grid"],
+                        "quali_pos": new_d_info["quali_pos"],
+                        "status": new_d_info["status"]
                     })
 
         for seat_key, seat_data in config["seats"].items():

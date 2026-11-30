@@ -26,19 +26,20 @@ The MusCup uses a unique reverse-position scoring system designed to reward high
 In real-world Formula 1, a driver who crashes on the final lap is often still "Classified" with a numerical finish (e.g., 18th place). **The MusCup does not reward crashes.** The ingestion script utilizes a Strict DNF protocol: if a driver's official status is anything other than "Finished" or "+[X] Lap", they are scored as a hard DNF and receive **0 points**.
 
 ## ✨ Key Features
-* **Automated Data Ingestion:** A GitHub Actions cron job automatically pings the Jolpica/Ergast API every Monday (12:00 UTC) to fetch the latest Grand Prix race results (Sprint races are intentionally excluded) and reconcile any retroactive FIA classification changes.
-* **Seat-Inheritance Protocol:** The app tracks *seats*, not just names. If a team uses a reserve/substitute driver for a weekend, the script automatically executes a mid-season swap, ensuring the points correctly route to the player who owns that team's seat.
-* **Monte Carlo Projections:** A predictive engine runs 1,000 statistical simulations of the remaining races based on current driver averages to project ultimate championship win probabilities.
-* **Interactive Data Visualization:** Features Plotly-powered, color-coordinated line charts tracking both Player points progression and the Top 5 overall drivers across the season.
+* **Automated Data Ingestion & Backfill:** A GitHub Actions cron job pings the Jolpica/Ergast API every Monday (12:00 UTC) to fetch Grand Prix race results, starting grids, qualifying positions, and retirement statuses (`grid`, `quali_pos`, `status`), while automatically reconciling any retroactive FIA classification changes. (Sprint races are intentionally excluded.)
+* **Seat-Inheritance Protocol:** The app tracks *seats*, not just names. Mid-season swaps are logged round-by-round in `seats_config.json["history"]`, ensuring all historical and future points route to the player who owns that team's seat.
+* **Performance & Analytics Tab:** Evaluates Fantasy Owner rosters (with a toggle for Real F1 Constructors) against expectations across four lenses: Expected Points vs. Actual (`xPts` from starting grid), Pre-Season Baseline (Round 1 Qualifying) vs. Current Pace, Recent Form & Momentum (Last 5 vs. Season Avg), and Reliability & Risk Profile (DNF rate, points lost to DNFs, and Mechanical vs. Crash DNF split).
+* **Upgraded Monte Carlo Projections:** Simulates remaining races of the 23-round 2026 season across the 22 active seats using Empirical-Bayes smoothed per-seat DNF probabilities, finishing variance, and a Full-Season vs. Recent-Form weighting toggle—producing a P1–P4 Finish Position Probability Matrix and Floor/Median/Ceiling points distributions.
+* **Interactive Data Visualization:** Features Plotly-powered, color-coordinated charts tracking Player points progression, Top 5 drivers, momentum quadrants, and DNF breakdowns.
 * **Password-Protected Admin Panel:** A secure UI tab allows the league commissioner to execute trades, assign unowned seats, and update the draft configuration on the fly.
 
 ## 🛠️ Architecture & Tech Stack
-* **Frontend/UI:** Streamlit
-* **Data Processing:** Pandas, NumPy
-* **Data Visualization:** Plotly Express
-* **Automation:** GitHub Actions (YAML)
-* **API Integration:** Jolpica (Ergast F1 API fallback)
-* **Data Storage:** Flat files stored in the repository (`seats_config.json` for state management, `race_results.csv` for historical logs).
+* **Frontend/UI:** Streamlit (`app.py`)
+* **Analytics & Simulation Engine:** Pure Pandas & NumPy module (`analytics.py`)
+* **Data Visualization:** Plotly Express / Graph Objects
+* **Automation:** GitHub Actions (`.github/workflows/f1_ingest.yml`)
+* **API Integration:** Jolpica (Ergast F1 API)
+* **Data Storage:** Flat files stored in the repository (`seats_config.json` for state/history management, `race_results.csv` for historical race logs including `grid`, `quali_pos`, and `status`).
 
 ## 🚀 How It Works
 1. **The Trigger:** A daily GitHub Action workflow runs `ingest_results.py`.
