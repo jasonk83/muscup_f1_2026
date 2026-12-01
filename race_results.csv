@@ -1,334 +1,334 @@
 race_id,round,driver,team,position,grid,quali_pos,status
-australian_grand_prix,1,George Russell,Mercedes,1,1,1,Finished
-australian_grand_prix,1,Andrea Kimi Antonelli,Mercedes,2,2,2,Finished
-australian_grand_prix,1,Charles Leclerc,Ferrari,3,4,4,Finished
-australian_grand_prix,1,Lewis Hamilton,Ferrari,4,7,7,Finished
-australian_grand_prix,1,Lando Norris,McLaren,5,6,6,Finished
-australian_grand_prix,1,Oscar Piastri,McLaren,DNF,5,5,Did not start
-australian_grand_prix,1,Max Verstappen,Red Bull,6,20,,Finished
-australian_grand_prix,1,Isack Hadjar,Red Bull,DNF,3,3,Retired
-australian_grand_prix,1,Oliver Bearman,Haas F1 Team,7,12,12,Lapped
-australian_grand_prix,1,Esteban Ocon,Haas F1 Team,11,13,13,Lapped
-australian_grand_prix,1,Arvid Lindblad,RB F1 Team,8,9,9,Lapped
-australian_grand_prix,1,Liam Lawson,RB F1 Team,13,8,8,Lapped
-australian_grand_prix,1,Gabriel Bortoleto,Audi,9,10,10,Lapped
-australian_grand_prix,1,Nico Hülkenberg,Audi,DNF,11,11,Did not start
-australian_grand_prix,1,Pierre Gasly,Alpine F1 Team,10,14,14,Lapped
-australian_grand_prix,1,Franco Colapinto,Alpine F1 Team,14,16,16,Lapped
-australian_grand_prix,1,Alexander Albon,Williams,12,15,15,Lapped
-australian_grand_prix,1,Carlos Sainz,Williams,15,21,,Lapped
-australian_grand_prix,1,Sergio Pérez,Cadillac F1 Team,16,18,18,Lapped
-australian_grand_prix,1,Valtteri Bottas,Cadillac F1 Team,DNF,19,19,Retired
-australian_grand_prix,1,Lance Stroll,Aston Martin,17,22,,Lapped
-australian_grand_prix,1,Fernando Alonso,Aston Martin,DNF,17,17,Retired
-chinese_grand_prix,2,Andrea Kimi Antonelli,Mercedes,1,1,1,Finished
-chinese_grand_prix,2,George Russell,Mercedes,2,2,2,Finished
-chinese_grand_prix,2,Lewis Hamilton,Ferrari,3,3,3,Finished
-chinese_grand_prix,2,Charles Leclerc,Ferrari,4,4,4,Finished
-chinese_grand_prix,2,Oliver Bearman,Haas F1 Team,5,10,10,Finished
-chinese_grand_prix,2,Esteban Ocon,Haas F1 Team,14,13,13,Lapped
-chinese_grand_prix,2,Pierre Gasly,Alpine F1 Team,6,7,7,Finished
-chinese_grand_prix,2,Franco Colapinto,Alpine F1 Team,10,12,12,Lapped
-chinese_grand_prix,2,Liam Lawson,RB F1 Team,7,14,14,Finished
-chinese_grand_prix,2,Arvid Lindblad,RB F1 Team,12,15,15,Lapped
-chinese_grand_prix,2,Isack Hadjar,Red Bull,8,9,9,Finished
-chinese_grand_prix,2,Max Verstappen,Red Bull,DNF,8,8,Retired
-chinese_grand_prix,2,Carlos Sainz,Williams,9,17,17,Lapped
-chinese_grand_prix,2,Alexander Albon,Williams,DNF,22,18,Did not start
-chinese_grand_prix,2,Nico Hülkenberg,Audi,11,11,11,Lapped
-chinese_grand_prix,2,Gabriel Bortoleto,Audi,DNF,16,16,Did not start
-chinese_grand_prix,2,Valtteri Bottas,Cadillac F1 Team,13,19,20,Lapped
-chinese_grand_prix,2,Sergio Pérez,Cadillac F1 Team,15,21,22,Lapped
-chinese_grand_prix,2,Fernando Alonso,Aston Martin,DNF,18,19,Retired
-chinese_grand_prix,2,Lance Stroll,Aston Martin,DNF,20,21,Retired
-chinese_grand_prix,2,Oscar Piastri,McLaren,DNF,5,5,Did not start
-chinese_grand_prix,2,Lando Norris,McLaren,DNF,6,6,Did not start
-japanese_grand_prix,3,Andrea Kimi Antonelli,Mercedes,1,1,1,Finished
-japanese_grand_prix,3,George Russell,Mercedes,4,2,2,Finished
-japanese_grand_prix,3,Oscar Piastri,McLaren,2,3,3,Finished
-japanese_grand_prix,3,Lando Norris,McLaren,5,5,5,Finished
-japanese_grand_prix,3,Charles Leclerc,Ferrari,3,4,4,Finished
-japanese_grand_prix,3,Lewis Hamilton,Ferrari,6,6,6,Finished
-japanese_grand_prix,3,Pierre Gasly,Alpine F1 Team,7,7,7,Finished
-japanese_grand_prix,3,Franco Colapinto,Alpine F1 Team,16,15,15,Finished
-japanese_grand_prix,3,Max Verstappen,Red Bull,8,11,11,Finished
-japanese_grand_prix,3,Isack Hadjar,Red Bull,12,8,8,Finished
-japanese_grand_prix,3,Liam Lawson,RB F1 Team,9,14,14,Finished
-japanese_grand_prix,3,Arvid Lindblad,RB F1 Team,14,10,10,Finished
-japanese_grand_prix,3,Esteban Ocon,Haas F1 Team,10,12,12,Finished
-japanese_grand_prix,3,Oliver Bearman,Haas F1 Team,DNF,18,18,Retired
-japanese_grand_prix,3,Nico Hülkenberg,Audi,11,13,13,Finished
-japanese_grand_prix,3,Gabriel Bortoleto,Audi,13,9,9,Finished
-japanese_grand_prix,3,Carlos Sainz,Williams,15,16,16,Finished
-japanese_grand_prix,3,Alexander Albon,Williams,20,17,17,Lapped
-japanese_grand_prix,3,Sergio Pérez,Cadillac F1 Team,17,19,19,Finished
-japanese_grand_prix,3,Valtteri Bottas,Cadillac F1 Team,19,20,20,Lapped
-japanese_grand_prix,3,Fernando Alonso,Aston Martin,18,21,21,Lapped
-japanese_grand_prix,3,Lance Stroll,Aston Martin,DNF,22,22,Retired
-miami_grand_prix,4,Andrea Kimi Antonelli,Mercedes,1,1,1,Finished
-miami_grand_prix,4,George Russell,Mercedes,4,5,5,Finished
-miami_grand_prix,4,Lando Norris,McLaren,2,4,4,Finished
-miami_grand_prix,4,Oscar Piastri,McLaren,3,7,7,Finished
-miami_grand_prix,4,Max Verstappen,Red Bull,5,2,2,Finished
-miami_grand_prix,4,Isack Hadjar,Red Bull,DNF,22,22,Retired
-miami_grand_prix,4,Lewis Hamilton,Ferrari,6,6,6,Finished
-miami_grand_prix,4,Charles Leclerc,Ferrari,8,3,3,Finished
-miami_grand_prix,4,Franco Colapinto,Alpine F1 Team,7,8,8,Finished
-miami_grand_prix,4,Pierre Gasly,Alpine F1 Team,DNF,9,9,Retired
-miami_grand_prix,4,Carlos Sainz,Williams,9,13,13,Finished
-miami_grand_prix,4,Alexander Albon,Williams,10,15,15,Finished
-miami_grand_prix,4,Oliver Bearman,Haas F1 Team,11,12,12,Lapped
-miami_grand_prix,4,Esteban Ocon,Haas F1 Team,13,14,14,Lapped
-miami_grand_prix,4,Gabriel Bortoleto,Audi,12,21,21,Lapped
-miami_grand_prix,4,Nico Hülkenberg,Audi,DNF,10,10,Retired
-miami_grand_prix,4,Arvid Lindblad,RB F1 Team,14,16,16,Lapped
-miami_grand_prix,4,Liam Lawson,RB F1 Team,DNF,11,11,Retired
-miami_grand_prix,4,Fernando Alonso,Aston Martin,15,17,17,Lapped
-miami_grand_prix,4,Lance Stroll,Aston Martin,17,18,18,Lapped
-miami_grand_prix,4,Sergio Pérez,Cadillac F1 Team,16,20,20,Lapped
-miami_grand_prix,4,Valtteri Bottas,Cadillac F1 Team,18,19,19,Lapped
-canadian_grand_prix,5,Andrea Kimi Antonelli,Mercedes,1,2,2,Finished
-canadian_grand_prix,5,George Russell,Mercedes,DNF,1,1,Retired
-canadian_grand_prix,5,Lewis Hamilton,Ferrari,2,5,5,Finished
-canadian_grand_prix,5,Charles Leclerc,Ferrari,4,8,8,Finished
-canadian_grand_prix,5,Max Verstappen,Red Bull,3,6,6,Finished
-canadian_grand_prix,5,Isack Hadjar,Red Bull,5,7,7,Lapped
-canadian_grand_prix,5,Franco Colapinto,Alpine F1 Team,6,10,10,Lapped
-canadian_grand_prix,5,Pierre Gasly,Alpine F1 Team,8,14,14,Lapped
-canadian_grand_prix,5,Liam Lawson,RB F1 Team,7,12,12,Lapped
-canadian_grand_prix,5,Arvid Lindblad,RB F1 Team,DNF,9,9,Did not start
-canadian_grand_prix,5,Carlos Sainz,Williams,9,15,15,Lapped
-canadian_grand_prix,5,Alexander Albon,Williams,DNF,18,18,Retired
-canadian_grand_prix,5,Oliver Bearman,Haas F1 Team,10,16,16,Lapped
-canadian_grand_prix,5,Esteban Ocon,Haas F1 Team,14,17,17,Lapped
-canadian_grand_prix,5,Oscar Piastri,McLaren,11,4,4,Lapped
-canadian_grand_prix,5,Lando Norris,McLaren,DNF,3,3,Retired
-canadian_grand_prix,5,Nico Hülkenberg,Audi,12,11,11,Lapped
-canadian_grand_prix,5,Gabriel Bortoleto,Audi,13,13,13,Lapped
-canadian_grand_prix,5,Lance Stroll,Aston Martin,15,22,21,Lapped
-canadian_grand_prix,5,Fernando Alonso,Aston Martin,DNF,19,19,Retired
-canadian_grand_prix,5,Valtteri Bottas,Cadillac F1 Team,16,21,22,Lapped
-canadian_grand_prix,5,Sergio Pérez,Cadillac F1 Team,DNF,20,20,Retired
-monaco_grand_prix,6,Andrea Kimi Antonelli,Mercedes,1,1,1,Finished
-monaco_grand_prix,6,George Russell,Mercedes,12,6,6,Finished
-monaco_grand_prix,6,Lewis Hamilton,Ferrari,2,3,3,Finished
-monaco_grand_prix,6,Charles Leclerc,Ferrari,DNF,4,4,Retired
-monaco_grand_prix,6,Pierre Gasly,Alpine F1 Team,7,9,9,Finished
-monaco_grand_prix,6,Franco Colapinto,Alpine F1 Team,14,14,14,Finished
-monaco_grand_prix,6,Isack Hadjar,Red Bull,3,5,5,Finished
-monaco_grand_prix,6,Max Verstappen,Red Bull,DNF,2,2,Retired
-monaco_grand_prix,6,Oscar Piastri,McLaren,4,7,7,Finished
-monaco_grand_prix,6,Lando Norris,McLaren,DNF,8,8,Retired
-monaco_grand_prix,6,Liam Lawson,RB F1 Team,5,10,10,Finished
-monaco_grand_prix,6,Arvid Lindblad,RB F1 Team,6,15,15,Finished
-monaco_grand_prix,6,Alexander Albon,Williams,8,11,11,Finished
-monaco_grand_prix,6,Carlos Sainz,Williams,DNF,12,12,Retired
-monaco_grand_prix,6,Esteban Ocon,Haas F1 Team,9,17,17,Finished
-monaco_grand_prix,6,Oliver Bearman,Haas F1 Team,DNF,19,19,Retired
-monaco_grand_prix,6,Fernando Alonso,Aston Martin,10,21,21,Finished
-monaco_grand_prix,6,Lance Stroll,Aston Martin,DNF,22,22,Retired
-monaco_grand_prix,6,Gabriel Bortoleto,Audi,11,16,16,Finished
-monaco_grand_prix,6,Nico Hülkenberg,Audi,13,13,13,Finished
-monaco_grand_prix,6,Sergio Pérez,Cadillac F1 Team,15,18,18,Finished
-monaco_grand_prix,6,Valtteri Bottas,Cadillac F1 Team,DNF,20,20,Retired
-barcelona_grand_prix,7,Lewis Hamilton,Ferrari,1,2,2,Finished
-barcelona_grand_prix,7,Charles Leclerc,Ferrari,DNF,10,10,Retired
-barcelona_grand_prix,7,George Russell,Mercedes,2,1,1,Finished
-barcelona_grand_prix,7,Andrea Kimi Antonelli,Mercedes,DNF,3,3,Retired
-barcelona_grand_prix,7,Lando Norris,McLaren,3,4,4,Finished
-barcelona_grand_prix,7,Oscar Piastri,McLaren,5,7,7,Finished
-barcelona_grand_prix,7,Max Verstappen,Red Bull,4,5,5,Finished
-barcelona_grand_prix,7,Isack Hadjar,Red Bull,6,6,6,Lapped
-barcelona_grand_prix,7,Pierre Gasly,Alpine F1 Team,7,14,14,Lapped
-barcelona_grand_prix,7,Franco Colapinto,Alpine F1 Team,10,13,13,Lapped
-barcelona_grand_prix,7,Liam Lawson,RB F1 Team,8,8,8,Lapped
-barcelona_grand_prix,7,Arvid Lindblad,RB F1 Team,9,11,11,Lapped
-barcelona_grand_prix,7,Gabriel Bortoleto,Audi,11,12,12,Lapped
-barcelona_grand_prix,7,Nico Hülkenberg,Audi,DNF,9,9,Retired
-barcelona_grand_prix,7,Carlos Sainz,Williams,12,16,16,Lapped
-barcelona_grand_prix,7,Alexander Albon,Williams,18,18,18,Lapped
-barcelona_grand_prix,7,Esteban Ocon,Haas F1 Team,13,17,17,Lapped
-barcelona_grand_prix,7,Oliver Bearman,Haas F1 Team,DNF,15,15,Retired
-barcelona_grand_prix,7,Sergio Pérez,Cadillac F1 Team,14,19,19,Lapped
-barcelona_grand_prix,7,Valtteri Bottas,Cadillac F1 Team,DNF,20,20,Retired
-barcelona_grand_prix,7,Fernando Alonso,Aston Martin,DNF,22,22,Retired
-barcelona_grand_prix,7,Lance Stroll,Aston Martin,DNF,21,21,Retired
-austrian_grand_prix,8,George Russell,Mercedes,1,1,1,Finished
-austrian_grand_prix,8,Andrea Kimi Antonelli,Mercedes,3,4,4,Finished
-austrian_grand_prix,8,Max Verstappen,Red Bull,2,5,5,Finished
-austrian_grand_prix,8,Isack Hadjar,Red Bull,6,8,8,Finished
-austrian_grand_prix,8,Oscar Piastri,McLaren,4,7,7,Finished
-austrian_grand_prix,8,Lando Norris,McLaren,7,6,6,Finished
-austrian_grand_prix,8,Lewis Hamilton,Ferrari,5,3,3,Finished
-austrian_grand_prix,8,Charles Leclerc,Ferrari,8,2,2,Finished
-austrian_grand_prix,8,Liam Lawson,RB F1 Team,9,9,9,Lapped
-austrian_grand_prix,8,Arvid Lindblad,RB F1 Team,10,10,10,Lapped
-austrian_grand_prix,8,Gabriel Bortoleto,Audi,11,12,12,Lapped
-austrian_grand_prix,8,Nico Hülkenberg,Audi,12,14,14,Lapped
-austrian_grand_prix,8,Pierre Gasly,Alpine F1 Team,13,11,11,Lapped
-austrian_grand_prix,8,Franco Colapinto,Alpine F1 Team,15,16,16,Lapped
-austrian_grand_prix,8,Oliver Bearman,Haas F1 Team,14,13,13,Lapped
-austrian_grand_prix,8,Esteban Ocon,Haas F1 Team,16,15,15,Lapped
-austrian_grand_prix,8,Alexander Albon,Williams,17,18,18,Lapped
-austrian_grand_prix,8,Carlos Sainz,Williams,DNF,17,17,Retired
-austrian_grand_prix,8,Fernando Alonso,Aston Martin,18,21,21,Lapped
-austrian_grand_prix,8,Lance Stroll,Aston Martin,DNF,22,22,Retired
-austrian_grand_prix,8,Sergio Pérez,Cadillac F1 Team,DNF,19,19,Retired
-austrian_grand_prix,8,Valtteri Bottas,Cadillac F1 Team,DNF,20,20,Retired
-british_grand_prix,9,Charles Leclerc,Ferrari,1,2,2,Finished
-british_grand_prix,9,Lewis Hamilton,Ferrari,3,3,3,Finished
-british_grand_prix,9,George Russell,Mercedes,2,4,4,Finished
-british_grand_prix,9,Andrea Kimi Antonelli,Mercedes,15,1,1,Finished
-british_grand_prix,9,Lando Norris,McLaren,4,6,6,Finished
-british_grand_prix,9,Oscar Piastri,McLaren,11,8,8,Finished
-british_grand_prix,9,Isack Hadjar,Red Bull,5,5,5,Finished
-british_grand_prix,9,Max Verstappen,Red Bull,DNF,7,7,Retired
-british_grand_prix,9,Liam Lawson,RB F1 Team,6,10,10,Finished
-british_grand_prix,9,Arvid Lindblad,RB F1 Team,7,9,9,Finished
-british_grand_prix,9,Gabriel Bortoleto,Audi,8,11,11,Finished
-british_grand_prix,9,Nico Hülkenberg,Audi,DNF,12,13,Retired
-british_grand_prix,9,Franco Colapinto,Alpine F1 Team,9,19,19,Finished
-british_grand_prix,9,Pierre Gasly,Alpine F1 Team,10,15,12,Finished
-british_grand_prix,9,Oliver Bearman,Haas F1 Team,12,13,14,Finished
-british_grand_prix,9,Esteban Ocon,Haas F1 Team,13,17,17,Finished
-british_grand_prix,9,Sergio Pérez,Cadillac F1 Team,14,20,20,Finished
-british_grand_prix,9,Valtteri Bottas,Cadillac F1 Team,16,18,18,Finished
-british_grand_prix,9,Carlos Sainz,Williams,17,14,15,Lapped
-british_grand_prix,9,Alexander Albon,Williams,DNF,16,16,Retired
-british_grand_prix,9,Fernando Alonso,Aston Martin,18,21,22,Lapped
-british_grand_prix,9,Lance Stroll,Aston Martin,19,22,21,Lapped
-belgian_grand_prix,10,Andrea Kimi Antonelli,Mercedes,1,1,1,Finished
-belgian_grand_prix,10,George Russell,Mercedes,DNF,3,4,Retired
-belgian_grand_prix,10,Charles Leclerc,Ferrari,2,4,5,Finished
-belgian_grand_prix,10,Lewis Hamilton,Ferrari,4,5,6,Finished
-belgian_grand_prix,10,Max Verstappen,Red Bull,3,2,2,Finished
-belgian_grand_prix,10,Isack Hadjar,Red Bull,6,21,10,Finished
-belgian_grand_prix,10,Oscar Piastri,McLaren,5,6,7,Finished
-belgian_grand_prix,10,Lando Norris,McLaren,7,13,3,Finished
-belgian_grand_prix,10,Gabriel Bortoleto,Audi,8,8,9,Finished
-belgian_grand_prix,10,Nico Hülkenberg,Audi,13,12,14,Finished
-belgian_grand_prix,10,Arvid Lindblad,RB F1 Team,9,7,8,Finished
-belgian_grand_prix,10,Liam Lawson,RB F1 Team,12,9,11,Finished
-belgian_grand_prix,10,Franco Colapinto,Alpine F1 Team,10,11,13,Finished
-belgian_grand_prix,10,Pierre Gasly,Alpine F1 Team,11,10,12,Finished
-belgian_grand_prix,10,Oliver Bearman,Haas F1 Team,14,14,16,Finished
-belgian_grand_prix,10,Esteban Ocon,Haas F1 Team,17,16,18,Finished
-belgian_grand_prix,10,Alexander Albon,Williams,15,15,17,Finished
-belgian_grand_prix,10,Carlos Sainz,Williams,16,19,15,Finished
-belgian_grand_prix,10,Valtteri Bottas,Cadillac F1 Team,18,17,19,Lapped
-belgian_grand_prix,10,Sergio Pérez,Cadillac F1 Team,DNF,18,20,Retired
-belgian_grand_prix,10,Fernando Alonso,Aston Martin,19,22,21,Lapped
-belgian_grand_prix,10,Lance Stroll,Aston Martin,DNF,20,22,Retired
-hungarian_grand_prix,11,Lando Norris,McLaren,1,,,
-hungarian_grand_prix,11,Oscar Piastri,McLaren,DNF,,,
-hungarian_grand_prix,11,Max Verstappen,Red Bull,2,,,
-hungarian_grand_prix,11,Isack Hadjar,Red Bull,6,,,
-hungarian_grand_prix,11,Andrea Kimi Antonelli,Mercedes,3,,,
-hungarian_grand_prix,11,George Russell,Mercedes,7,,,
-hungarian_grand_prix,11,Charles Leclerc,Ferrari,4,,,
-hungarian_grand_prix,11,Lewis Hamilton,Ferrari,5,,,
-hungarian_grand_prix,11,Liam Lawson,RB F1 Team,8,,,
-hungarian_grand_prix,11,Arvid Lindblad,RB F1 Team,10,,,
-hungarian_grand_prix,11,Nico Hülkenberg,Audi,9,,,
-hungarian_grand_prix,11,Gabriel Bortoleto,Audi,11,,,
-hungarian_grand_prix,11,Pierre Gasly,Alpine F1 Team,12,,,
-hungarian_grand_prix,11,Franco Colapinto,Alpine F1 Team,15,,,
-hungarian_grand_prix,11,Lance Stroll,Aston Martin,13,,,
-hungarian_grand_prix,11,Fernando Alonso,Aston Martin,14,,,
-hungarian_grand_prix,11,Esteban Ocon,Haas F1 Team,16,,,
-hungarian_grand_prix,11,Oliver Bearman,Haas F1 Team,19,,,
-hungarian_grand_prix,11,Alexander Albon,Williams,17,,,
-hungarian_grand_prix,11,Carlos Sainz,Williams,18,,,
-hungarian_grand_prix,11,Sergio Pérez,Cadillac F1 Team,DNF,,,
-hungarian_grand_prix,11,Valtteri Bottas,Cadillac F1 Team,DNF,,,
-dutch_grand_prix,12,Lando Norris,McLaren,1,,,
-dutch_grand_prix,12,Oscar Piastri,McLaren,6,,,
-dutch_grand_prix,12,Andrea Kimi Antonelli,Mercedes,2,,,
-dutch_grand_prix,12,George Russell,Mercedes,3,,,
-dutch_grand_prix,12,Lewis Hamilton,Ferrari,4,,,
-dutch_grand_prix,12,Charles Leclerc,Ferrari,5,,,
-dutch_grand_prix,12,Max Verstappen,Red Bull,DNF,,,
-dutch_grand_prix,12,Liam Lawson,Red Bull,7,,,
-dutch_grand_prix,12,Nico Hülkenberg,Audi,8,,,
-dutch_grand_prix,12,Gabriel Bortoleto,Audi,13,,,
-dutch_grand_prix,12,Fernando Alonso,Aston Martin,9,,,
-dutch_grand_prix,12,Lance Stroll,Aston Martin,DNF,,,
-dutch_grand_prix,12,Pierre Gasly,Alpine F1 Team,10,,,
-dutch_grand_prix,12,Franco Colapinto,Alpine F1 Team,14,,,
-dutch_grand_prix,12,Arvid Lindblad,RB F1 Team,12,,,
-dutch_grand_prix,12,Yuki Tsunoda,RB F1 Team,11,,,
-dutch_grand_prix,12,Sergio Pérez,Cadillac F1 Team,15,,,
-dutch_grand_prix,12,Valtteri Bottas,Cadillac F1 Team,DNF,,,
-dutch_grand_prix,12,Carlos Sainz,Williams,16,,,
-dutch_grand_prix,12,Alexander Albon,Williams,DNF,,,
-dutch_grand_prix,12,Esteban Ocon,Haas F1 Team,DNF,,,
-dutch_grand_prix,12,Oliver Bearman,Haas F1 Team,DNF,,,
-italian_grand_prix,13,Andrea Kimi Antonelli,Mercedes,1,,,
-italian_grand_prix,13,George Russell,Mercedes,2,,,
-italian_grand_prix,13,Max Verstappen,Red Bull,3,,,
-italian_grand_prix,13,Liam Lawson,Red Bull,14,,,
-italian_grand_prix,13,Lando Norris,McLaren,4,,,
-italian_grand_prix,13,Oscar Piastri,McLaren,5,,,
-italian_grand_prix,13,Lewis Hamilton,Ferrari,6,,,
-italian_grand_prix,13,Charles Leclerc,Ferrari,DNF,,,
-italian_grand_prix,13,Pierre Gasly,Alpine F1 Team,7,,,
-italian_grand_prix,13,Franco Colapinto,Alpine F1 Team,9,,,
-italian_grand_prix,13,Arvid Lindblad,RB F1 Team,8,,,
-italian_grand_prix,13,Yuki Tsunoda,RB F1 Team,10,,,
-italian_grand_prix,13,Gabriel Bortoleto,Audi,11,,,
-italian_grand_prix,13,Nico Hülkenberg,Audi,12,,,
-italian_grand_prix,13,Carlos Sainz,Williams,13,,,
-italian_grand_prix,13,Alexander Albon,Williams,17,,,
-italian_grand_prix,13,Oliver Bearman,Haas F1 Team,15,,,
-italian_grand_prix,13,Esteban Ocon,Haas F1 Team,16,,,
-italian_grand_prix,13,Sergio Pérez,Cadillac F1 Team,18,,,
-italian_grand_prix,13,Valtteri Bottas,Cadillac F1 Team,19,,,
-italian_grand_prix,13,Lance Stroll,Aston Martin,DNF,,,
-italian_grand_prix,13,Fernando Alonso,Aston Martin,DNF,,,
-spanish_grand_prix,14,Andrea Kimi Antonelli,Mercedes,1,,,
-spanish_grand_prix,14,George Russell,Mercedes,5,,,
-spanish_grand_prix,14,Max Verstappen,Red Bull,2,,,
-spanish_grand_prix,14,Liam Lawson,Red Bull,6,,,
-spanish_grand_prix,14,Lando Norris,McLaren,3,,,
-spanish_grand_prix,14,Oscar Piastri,McLaren,8,,,
-spanish_grand_prix,14,Charles Leclerc,Ferrari,4,,,
-spanish_grand_prix,14,Lewis Hamilton,Ferrari,DNF,,,
-spanish_grand_prix,14,Franco Colapinto,Alpine F1 Team,7,,,
-spanish_grand_prix,14,Pierre Gasly,Alpine F1 Team,12,,,
-spanish_grand_prix,14,Arvid Lindblad,RB F1 Team,9,,,
-spanish_grand_prix,14,Yuki Tsunoda,RB F1 Team,14,,,
-spanish_grand_prix,14,Nico Hülkenberg,Audi,10,,,
-spanish_grand_prix,14,Gabriel Bortoleto,Audi,13,,,
-spanish_grand_prix,14,Esteban Ocon,Haas F1 Team,11,,,
-spanish_grand_prix,14,Oliver Bearman,Haas F1 Team,16,,,
-spanish_grand_prix,14,Alexander Albon,Williams,15,,,
-spanish_grand_prix,14,Carlos Sainz,Williams,DNF,,,
-spanish_grand_prix,14,Fernando Alonso,Aston Martin,17,,,
-spanish_grand_prix,14,Lance Stroll,Aston Martin,DNF,,,
-spanish_grand_prix,14,Valtteri Bottas,Cadillac F1 Team,18,,,
-spanish_grand_prix,14,Sergio Pérez,Cadillac F1 Team,DNF,,,
-azerbaijan_grand_prix,15,George Russell,Mercedes,1,,,
-azerbaijan_grand_prix,15,Andrea Kimi Antonelli,Mercedes,5,,,
-azerbaijan_grand_prix,15,Max Verstappen,Red Bull,2,,,
-azerbaijan_grand_prix,15,Isack Hadjar,Red Bull,3,,,
-azerbaijan_grand_prix,15,Charles Leclerc,Ferrari,4,,,
-azerbaijan_grand_prix,15,Lewis Hamilton,Ferrari,6,,,
-azerbaijan_grand_prix,15,Arvid Lindblad,RB F1 Team,7,,,
-azerbaijan_grand_prix,15,Liam Lawson,RB F1 Team,12,,,
-azerbaijan_grand_prix,15,Esteban Ocon,Haas F1 Team,8,,,
-azerbaijan_grand_prix,15,Oliver Bearman,Haas F1 Team,9,,,
-azerbaijan_grand_prix,15,Carlos Sainz,Williams,10,,,
-azerbaijan_grand_prix,15,Alexander Albon,Williams,DNF,,,
-azerbaijan_grand_prix,15,Nico Hülkenberg,Audi,11,,,
-azerbaijan_grand_prix,15,Gabriel Bortoleto,Audi,15,,,
-azerbaijan_grand_prix,15,Oscar Piastri,McLaren,13,,,
-azerbaijan_grand_prix,15,Lando Norris,McLaren,DNF,,,
-azerbaijan_grand_prix,15,Sergio Pérez,Cadillac F1 Team,14,,,
-azerbaijan_grand_prix,15,Valtteri Bottas,Cadillac F1 Team,DNF,,,
-azerbaijan_grand_prix,15,Franco Colapinto,Alpine F1 Team,DNF,,,
-azerbaijan_grand_prix,15,Pierre Gasly,Alpine F1 Team,DNF,,,
-azerbaijan_grand_prix,15,Fernando Alonso,Aston Martin,DNF,,,
-azerbaijan_grand_prix,15,Lance Stroll,Aston Martin,DNF,,,
+australian_grand_prix,1,George Russell,Mercedes,1,1.0,1.0,Finished
+australian_grand_prix,1,Andrea Kimi Antonelli,Mercedes,2,2.0,2.0,Finished
+australian_grand_prix,1,Charles Leclerc,Ferrari,3,4.0,4.0,Finished
+australian_grand_prix,1,Lewis Hamilton,Ferrari,4,7.0,7.0,Finished
+australian_grand_prix,1,Lando Norris,McLaren,5,6.0,6.0,Finished
+australian_grand_prix,1,Oscar Piastri,McLaren,DNF,5.0,5.0,Did not start
+australian_grand_prix,1,Max Verstappen,Red Bull,6,20.0,,Finished
+australian_grand_prix,1,Isack Hadjar,Red Bull,DNF,3.0,3.0,Retired
+australian_grand_prix,1,Oliver Bearman,Haas F1 Team,7,12.0,12.0,Lapped
+australian_grand_prix,1,Esteban Ocon,Haas F1 Team,11,13.0,13.0,Lapped
+australian_grand_prix,1,Arvid Lindblad,RB F1 Team,8,9.0,9.0,Lapped
+australian_grand_prix,1,Liam Lawson,RB F1 Team,13,8.0,8.0,Lapped
+australian_grand_prix,1,Gabriel Bortoleto,Audi,9,10.0,10.0,Lapped
+australian_grand_prix,1,Nico Hülkenberg,Audi,DNF,11.0,11.0,Did not start
+australian_grand_prix,1,Pierre Gasly,Alpine F1 Team,10,14.0,14.0,Lapped
+australian_grand_prix,1,Franco Colapinto,Alpine F1 Team,14,16.0,16.0,Lapped
+australian_grand_prix,1,Alexander Albon,Williams,12,15.0,15.0,Lapped
+australian_grand_prix,1,Carlos Sainz,Williams,15,21.0,,Lapped
+australian_grand_prix,1,Sergio Pérez,Cadillac F1 Team,16,18.0,18.0,Lapped
+australian_grand_prix,1,Valtteri Bottas,Cadillac F1 Team,DNF,19.0,19.0,Retired
+australian_grand_prix,1,Lance Stroll,Aston Martin,17,22.0,,Lapped
+australian_grand_prix,1,Fernando Alonso,Aston Martin,DNF,17.0,17.0,Retired
+chinese_grand_prix,2,Andrea Kimi Antonelli,Mercedes,1,1.0,1.0,Finished
+chinese_grand_prix,2,George Russell,Mercedes,2,2.0,2.0,Finished
+chinese_grand_prix,2,Lewis Hamilton,Ferrari,3,3.0,3.0,Finished
+chinese_grand_prix,2,Charles Leclerc,Ferrari,4,4.0,4.0,Finished
+chinese_grand_prix,2,Oliver Bearman,Haas F1 Team,5,10.0,10.0,Finished
+chinese_grand_prix,2,Esteban Ocon,Haas F1 Team,14,13.0,13.0,Lapped
+chinese_grand_prix,2,Pierre Gasly,Alpine F1 Team,6,7.0,7.0,Finished
+chinese_grand_prix,2,Franco Colapinto,Alpine F1 Team,10,12.0,12.0,Lapped
+chinese_grand_prix,2,Liam Lawson,RB F1 Team,7,14.0,14.0,Finished
+chinese_grand_prix,2,Arvid Lindblad,RB F1 Team,12,15.0,15.0,Lapped
+chinese_grand_prix,2,Isack Hadjar,Red Bull,8,9.0,9.0,Finished
+chinese_grand_prix,2,Max Verstappen,Red Bull,DNF,8.0,8.0,Retired
+chinese_grand_prix,2,Carlos Sainz,Williams,9,17.0,17.0,Lapped
+chinese_grand_prix,2,Alexander Albon,Williams,DNF,22.0,18.0,Did not start
+chinese_grand_prix,2,Nico Hülkenberg,Audi,11,11.0,11.0,Lapped
+chinese_grand_prix,2,Gabriel Bortoleto,Audi,DNF,16.0,16.0,Did not start
+chinese_grand_prix,2,Valtteri Bottas,Cadillac F1 Team,13,19.0,20.0,Lapped
+chinese_grand_prix,2,Sergio Pérez,Cadillac F1 Team,15,21.0,22.0,Lapped
+chinese_grand_prix,2,Fernando Alonso,Aston Martin,DNF,18.0,19.0,Retired
+chinese_grand_prix,2,Lance Stroll,Aston Martin,DNF,20.0,21.0,Retired
+chinese_grand_prix,2,Oscar Piastri,McLaren,DNF,5.0,5.0,Did not start
+chinese_grand_prix,2,Lando Norris,McLaren,DNF,6.0,6.0,Did not start
+japanese_grand_prix,3,Andrea Kimi Antonelli,Mercedes,1,1.0,1.0,Finished
+japanese_grand_prix,3,George Russell,Mercedes,4,2.0,2.0,Finished
+japanese_grand_prix,3,Oscar Piastri,McLaren,2,3.0,3.0,Finished
+japanese_grand_prix,3,Lando Norris,McLaren,5,5.0,5.0,Finished
+japanese_grand_prix,3,Charles Leclerc,Ferrari,3,4.0,4.0,Finished
+japanese_grand_prix,3,Lewis Hamilton,Ferrari,6,6.0,6.0,Finished
+japanese_grand_prix,3,Pierre Gasly,Alpine F1 Team,7,7.0,7.0,Finished
+japanese_grand_prix,3,Franco Colapinto,Alpine F1 Team,16,15.0,15.0,Finished
+japanese_grand_prix,3,Max Verstappen,Red Bull,8,11.0,11.0,Finished
+japanese_grand_prix,3,Isack Hadjar,Red Bull,12,8.0,8.0,Finished
+japanese_grand_prix,3,Liam Lawson,RB F1 Team,9,14.0,14.0,Finished
+japanese_grand_prix,3,Arvid Lindblad,RB F1 Team,14,10.0,10.0,Finished
+japanese_grand_prix,3,Esteban Ocon,Haas F1 Team,10,12.0,12.0,Finished
+japanese_grand_prix,3,Oliver Bearman,Haas F1 Team,DNF,18.0,18.0,Retired
+japanese_grand_prix,3,Nico Hülkenberg,Audi,11,13.0,13.0,Finished
+japanese_grand_prix,3,Gabriel Bortoleto,Audi,13,9.0,9.0,Finished
+japanese_grand_prix,3,Carlos Sainz,Williams,15,16.0,16.0,Finished
+japanese_grand_prix,3,Alexander Albon,Williams,20,17.0,17.0,Lapped
+japanese_grand_prix,3,Sergio Pérez,Cadillac F1 Team,17,19.0,19.0,Finished
+japanese_grand_prix,3,Valtteri Bottas,Cadillac F1 Team,19,20.0,20.0,Lapped
+japanese_grand_prix,3,Fernando Alonso,Aston Martin,18,21.0,21.0,Lapped
+japanese_grand_prix,3,Lance Stroll,Aston Martin,DNF,22.0,22.0,Retired
+miami_grand_prix,4,Andrea Kimi Antonelli,Mercedes,1,1.0,1.0,Finished
+miami_grand_prix,4,George Russell,Mercedes,4,5.0,5.0,Finished
+miami_grand_prix,4,Lando Norris,McLaren,2,4.0,4.0,Finished
+miami_grand_prix,4,Oscar Piastri,McLaren,3,7.0,7.0,Finished
+miami_grand_prix,4,Max Verstappen,Red Bull,5,2.0,2.0,Finished
+miami_grand_prix,4,Isack Hadjar,Red Bull,DNF,22.0,22.0,Retired
+miami_grand_prix,4,Lewis Hamilton,Ferrari,6,6.0,6.0,Finished
+miami_grand_prix,4,Charles Leclerc,Ferrari,8,3.0,3.0,Finished
+miami_grand_prix,4,Franco Colapinto,Alpine F1 Team,7,8.0,8.0,Finished
+miami_grand_prix,4,Pierre Gasly,Alpine F1 Team,DNF,9.0,9.0,Retired
+miami_grand_prix,4,Carlos Sainz,Williams,9,13.0,13.0,Finished
+miami_grand_prix,4,Alexander Albon,Williams,10,15.0,15.0,Finished
+miami_grand_prix,4,Oliver Bearman,Haas F1 Team,11,12.0,12.0,Lapped
+miami_grand_prix,4,Esteban Ocon,Haas F1 Team,13,14.0,14.0,Lapped
+miami_grand_prix,4,Gabriel Bortoleto,Audi,12,21.0,21.0,Lapped
+miami_grand_prix,4,Nico Hülkenberg,Audi,DNF,10.0,10.0,Retired
+miami_grand_prix,4,Arvid Lindblad,RB F1 Team,14,16.0,16.0,Lapped
+miami_grand_prix,4,Liam Lawson,RB F1 Team,DNF,11.0,11.0,Retired
+miami_grand_prix,4,Fernando Alonso,Aston Martin,15,17.0,17.0,Lapped
+miami_grand_prix,4,Lance Stroll,Aston Martin,17,18.0,18.0,Lapped
+miami_grand_prix,4,Sergio Pérez,Cadillac F1 Team,16,20.0,20.0,Lapped
+miami_grand_prix,4,Valtteri Bottas,Cadillac F1 Team,18,19.0,19.0,Lapped
+canadian_grand_prix,5,Andrea Kimi Antonelli,Mercedes,1,2.0,2.0,Finished
+canadian_grand_prix,5,George Russell,Mercedes,DNF,1.0,1.0,Retired
+canadian_grand_prix,5,Lewis Hamilton,Ferrari,2,5.0,5.0,Finished
+canadian_grand_prix,5,Charles Leclerc,Ferrari,4,8.0,8.0,Finished
+canadian_grand_prix,5,Max Verstappen,Red Bull,3,6.0,6.0,Finished
+canadian_grand_prix,5,Isack Hadjar,Red Bull,5,7.0,7.0,Lapped
+canadian_grand_prix,5,Franco Colapinto,Alpine F1 Team,6,10.0,10.0,Lapped
+canadian_grand_prix,5,Pierre Gasly,Alpine F1 Team,8,14.0,14.0,Lapped
+canadian_grand_prix,5,Liam Lawson,RB F1 Team,7,12.0,12.0,Lapped
+canadian_grand_prix,5,Arvid Lindblad,RB F1 Team,DNF,9.0,9.0,Did not start
+canadian_grand_prix,5,Carlos Sainz,Williams,9,15.0,15.0,Lapped
+canadian_grand_prix,5,Alexander Albon,Williams,DNF,18.0,18.0,Retired
+canadian_grand_prix,5,Oliver Bearman,Haas F1 Team,10,16.0,16.0,Lapped
+canadian_grand_prix,5,Esteban Ocon,Haas F1 Team,14,17.0,17.0,Lapped
+canadian_grand_prix,5,Oscar Piastri,McLaren,11,4.0,4.0,Lapped
+canadian_grand_prix,5,Lando Norris,McLaren,DNF,3.0,3.0,Retired
+canadian_grand_prix,5,Nico Hülkenberg,Audi,12,11.0,11.0,Lapped
+canadian_grand_prix,5,Gabriel Bortoleto,Audi,13,13.0,13.0,Lapped
+canadian_grand_prix,5,Lance Stroll,Aston Martin,15,22.0,21.0,Lapped
+canadian_grand_prix,5,Fernando Alonso,Aston Martin,DNF,19.0,19.0,Retired
+canadian_grand_prix,5,Valtteri Bottas,Cadillac F1 Team,16,21.0,22.0,Lapped
+canadian_grand_prix,5,Sergio Pérez,Cadillac F1 Team,DNF,20.0,20.0,Retired
+monaco_grand_prix,6,Andrea Kimi Antonelli,Mercedes,1,1.0,1.0,Finished
+monaco_grand_prix,6,George Russell,Mercedes,12,6.0,6.0,Finished
+monaco_grand_prix,6,Lewis Hamilton,Ferrari,2,3.0,3.0,Finished
+monaco_grand_prix,6,Charles Leclerc,Ferrari,DNF,4.0,4.0,Retired
+monaco_grand_prix,6,Pierre Gasly,Alpine F1 Team,7,9.0,9.0,Finished
+monaco_grand_prix,6,Franco Colapinto,Alpine F1 Team,14,14.0,14.0,Finished
+monaco_grand_prix,6,Isack Hadjar,Red Bull,3,5.0,5.0,Finished
+monaco_grand_prix,6,Max Verstappen,Red Bull,DNF,2.0,2.0,Retired
+monaco_grand_prix,6,Oscar Piastri,McLaren,4,7.0,7.0,Finished
+monaco_grand_prix,6,Lando Norris,McLaren,DNF,8.0,8.0,Retired
+monaco_grand_prix,6,Liam Lawson,RB F1 Team,5,10.0,10.0,Finished
+monaco_grand_prix,6,Arvid Lindblad,RB F1 Team,6,15.0,15.0,Finished
+monaco_grand_prix,6,Alexander Albon,Williams,8,11.0,11.0,Finished
+monaco_grand_prix,6,Carlos Sainz,Williams,DNF,12.0,12.0,Retired
+monaco_grand_prix,6,Esteban Ocon,Haas F1 Team,9,17.0,17.0,Finished
+monaco_grand_prix,6,Oliver Bearman,Haas F1 Team,DNF,19.0,19.0,Retired
+monaco_grand_prix,6,Fernando Alonso,Aston Martin,10,21.0,21.0,Finished
+monaco_grand_prix,6,Lance Stroll,Aston Martin,DNF,22.0,22.0,Retired
+monaco_grand_prix,6,Gabriel Bortoleto,Audi,11,16.0,16.0,Finished
+monaco_grand_prix,6,Nico Hülkenberg,Audi,13,13.0,13.0,Finished
+monaco_grand_prix,6,Sergio Pérez,Cadillac F1 Team,15,18.0,18.0,Finished
+monaco_grand_prix,6,Valtteri Bottas,Cadillac F1 Team,DNF,20.0,20.0,Retired
+barcelona_grand_prix,7,Lewis Hamilton,Ferrari,1,2.0,2.0,Finished
+barcelona_grand_prix,7,Charles Leclerc,Ferrari,DNF,10.0,10.0,Retired
+barcelona_grand_prix,7,George Russell,Mercedes,2,1.0,1.0,Finished
+barcelona_grand_prix,7,Andrea Kimi Antonelli,Mercedes,DNF,3.0,3.0,Retired
+barcelona_grand_prix,7,Lando Norris,McLaren,3,4.0,4.0,Finished
+barcelona_grand_prix,7,Oscar Piastri,McLaren,5,7.0,7.0,Finished
+barcelona_grand_prix,7,Max Verstappen,Red Bull,4,5.0,5.0,Finished
+barcelona_grand_prix,7,Isack Hadjar,Red Bull,6,6.0,6.0,Lapped
+barcelona_grand_prix,7,Pierre Gasly,Alpine F1 Team,7,14.0,14.0,Lapped
+barcelona_grand_prix,7,Franco Colapinto,Alpine F1 Team,10,13.0,13.0,Lapped
+barcelona_grand_prix,7,Liam Lawson,RB F1 Team,8,8.0,8.0,Lapped
+barcelona_grand_prix,7,Arvid Lindblad,RB F1 Team,9,11.0,11.0,Lapped
+barcelona_grand_prix,7,Gabriel Bortoleto,Audi,11,12.0,12.0,Lapped
+barcelona_grand_prix,7,Nico Hülkenberg,Audi,DNF,9.0,9.0,Retired
+barcelona_grand_prix,7,Carlos Sainz,Williams,12,16.0,16.0,Lapped
+barcelona_grand_prix,7,Alexander Albon,Williams,18,18.0,18.0,Lapped
+barcelona_grand_prix,7,Esteban Ocon,Haas F1 Team,13,17.0,17.0,Lapped
+barcelona_grand_prix,7,Oliver Bearman,Haas F1 Team,DNF,15.0,15.0,Retired
+barcelona_grand_prix,7,Sergio Pérez,Cadillac F1 Team,14,19.0,19.0,Lapped
+barcelona_grand_prix,7,Valtteri Bottas,Cadillac F1 Team,DNF,20.0,20.0,Retired
+barcelona_grand_prix,7,Fernando Alonso,Aston Martin,DNF,22.0,22.0,Retired
+barcelona_grand_prix,7,Lance Stroll,Aston Martin,DNF,21.0,21.0,Retired
+austrian_grand_prix,8,George Russell,Mercedes,1,1.0,1.0,Finished
+austrian_grand_prix,8,Andrea Kimi Antonelli,Mercedes,3,4.0,4.0,Finished
+austrian_grand_prix,8,Max Verstappen,Red Bull,2,5.0,5.0,Finished
+austrian_grand_prix,8,Isack Hadjar,Red Bull,6,8.0,8.0,Finished
+austrian_grand_prix,8,Oscar Piastri,McLaren,4,7.0,7.0,Finished
+austrian_grand_prix,8,Lando Norris,McLaren,7,6.0,6.0,Finished
+austrian_grand_prix,8,Lewis Hamilton,Ferrari,5,3.0,3.0,Finished
+austrian_grand_prix,8,Charles Leclerc,Ferrari,8,2.0,2.0,Finished
+austrian_grand_prix,8,Liam Lawson,RB F1 Team,9,9.0,9.0,Lapped
+austrian_grand_prix,8,Arvid Lindblad,RB F1 Team,10,10.0,10.0,Lapped
+austrian_grand_prix,8,Gabriel Bortoleto,Audi,11,12.0,12.0,Lapped
+austrian_grand_prix,8,Nico Hülkenberg,Audi,12,14.0,14.0,Lapped
+austrian_grand_prix,8,Pierre Gasly,Alpine F1 Team,13,11.0,11.0,Lapped
+austrian_grand_prix,8,Franco Colapinto,Alpine F1 Team,15,16.0,16.0,Lapped
+austrian_grand_prix,8,Oliver Bearman,Haas F1 Team,14,13.0,13.0,Lapped
+austrian_grand_prix,8,Esteban Ocon,Haas F1 Team,16,15.0,15.0,Lapped
+austrian_grand_prix,8,Alexander Albon,Williams,17,18.0,18.0,Lapped
+austrian_grand_prix,8,Carlos Sainz,Williams,DNF,17.0,17.0,Retired
+austrian_grand_prix,8,Fernando Alonso,Aston Martin,18,21.0,21.0,Lapped
+austrian_grand_prix,8,Lance Stroll,Aston Martin,DNF,22.0,22.0,Retired
+austrian_grand_prix,8,Sergio Pérez,Cadillac F1 Team,DNF,19.0,19.0,Retired
+austrian_grand_prix,8,Valtteri Bottas,Cadillac F1 Team,DNF,20.0,20.0,Retired
+british_grand_prix,9,Charles Leclerc,Ferrari,1,2.0,2.0,Finished
+british_grand_prix,9,Lewis Hamilton,Ferrari,3,3.0,3.0,Finished
+british_grand_prix,9,George Russell,Mercedes,2,4.0,4.0,Finished
+british_grand_prix,9,Andrea Kimi Antonelli,Mercedes,15,1.0,1.0,Finished
+british_grand_prix,9,Lando Norris,McLaren,4,6.0,6.0,Finished
+british_grand_prix,9,Oscar Piastri,McLaren,11,8.0,8.0,Finished
+british_grand_prix,9,Isack Hadjar,Red Bull,5,5.0,5.0,Finished
+british_grand_prix,9,Max Verstappen,Red Bull,DNF,7.0,7.0,Retired
+british_grand_prix,9,Liam Lawson,RB F1 Team,6,10.0,10.0,Finished
+british_grand_prix,9,Arvid Lindblad,RB F1 Team,7,9.0,9.0,Finished
+british_grand_prix,9,Gabriel Bortoleto,Audi,8,11.0,11.0,Finished
+british_grand_prix,9,Nico Hülkenberg,Audi,DNF,12.0,13.0,Retired
+british_grand_prix,9,Franco Colapinto,Alpine F1 Team,9,19.0,19.0,Finished
+british_grand_prix,9,Pierre Gasly,Alpine F1 Team,10,15.0,12.0,Finished
+british_grand_prix,9,Oliver Bearman,Haas F1 Team,12,13.0,14.0,Finished
+british_grand_prix,9,Esteban Ocon,Haas F1 Team,13,17.0,17.0,Finished
+british_grand_prix,9,Sergio Pérez,Cadillac F1 Team,14,20.0,20.0,Finished
+british_grand_prix,9,Valtteri Bottas,Cadillac F1 Team,16,18.0,18.0,Finished
+british_grand_prix,9,Carlos Sainz,Williams,17,14.0,15.0,Lapped
+british_grand_prix,9,Alexander Albon,Williams,DNF,16.0,16.0,Retired
+british_grand_prix,9,Fernando Alonso,Aston Martin,18,21.0,22.0,Lapped
+british_grand_prix,9,Lance Stroll,Aston Martin,19,22.0,21.0,Lapped
+belgian_grand_prix,10,Andrea Kimi Antonelli,Mercedes,1,1.0,1.0,Finished
+belgian_grand_prix,10,George Russell,Mercedes,DNF,3.0,4.0,Retired
+belgian_grand_prix,10,Charles Leclerc,Ferrari,2,4.0,5.0,Finished
+belgian_grand_prix,10,Lewis Hamilton,Ferrari,4,5.0,6.0,Finished
+belgian_grand_prix,10,Max Verstappen,Red Bull,3,2.0,2.0,Finished
+belgian_grand_prix,10,Isack Hadjar,Red Bull,6,21.0,10.0,Finished
+belgian_grand_prix,10,Oscar Piastri,McLaren,5,6.0,7.0,Finished
+belgian_grand_prix,10,Lando Norris,McLaren,7,13.0,3.0,Finished
+belgian_grand_prix,10,Gabriel Bortoleto,Audi,8,8.0,9.0,Finished
+belgian_grand_prix,10,Nico Hülkenberg,Audi,13,12.0,14.0,Finished
+belgian_grand_prix,10,Arvid Lindblad,RB F1 Team,9,7.0,8.0,Finished
+belgian_grand_prix,10,Liam Lawson,RB F1 Team,12,9.0,11.0,Finished
+belgian_grand_prix,10,Franco Colapinto,Alpine F1 Team,10,11.0,13.0,Finished
+belgian_grand_prix,10,Pierre Gasly,Alpine F1 Team,11,10.0,12.0,Finished
+belgian_grand_prix,10,Oliver Bearman,Haas F1 Team,14,14.0,16.0,Finished
+belgian_grand_prix,10,Esteban Ocon,Haas F1 Team,17,16.0,18.0,Finished
+belgian_grand_prix,10,Alexander Albon,Williams,15,15.0,17.0,Finished
+belgian_grand_prix,10,Carlos Sainz,Williams,16,19.0,15.0,Finished
+belgian_grand_prix,10,Valtteri Bottas,Cadillac F1 Team,18,17.0,19.0,Lapped
+belgian_grand_prix,10,Sergio Pérez,Cadillac F1 Team,DNF,18.0,20.0,Retired
+belgian_grand_prix,10,Fernando Alonso,Aston Martin,19,22.0,21.0,Lapped
+belgian_grand_prix,10,Lance Stroll,Aston Martin,DNF,20.0,22.0,Retired
+hungarian_grand_prix,11,Lando Norris,McLaren,1,1,1,Finished
+hungarian_grand_prix,11,Oscar Piastri,McLaren,DNF,3,5,Retired
+hungarian_grand_prix,11,Max Verstappen,Red Bull,2,4,6,Finished
+hungarian_grand_prix,11,Isack Hadjar,Red Bull,6,8,8,Finished
+hungarian_grand_prix,11,Andrea Kimi Antonelli,Mercedes,3,7,4,Finished
+hungarian_grand_prix,11,George Russell,Mercedes,7,6,7,Finished
+hungarian_grand_prix,11,Charles Leclerc,Ferrari,4,2,3,Finished
+hungarian_grand_prix,11,Lewis Hamilton,Ferrari,5,5,2,Finished
+hungarian_grand_prix,11,Liam Lawson,RB F1 Team,8,11,11,Lapped
+hungarian_grand_prix,11,Arvid Lindblad,RB F1 Team,10,9,9,Lapped
+hungarian_grand_prix,11,Nico Hülkenberg,Audi,9,10,10,Lapped
+hungarian_grand_prix,11,Gabriel Bortoleto,Audi,11,14,14,Lapped
+hungarian_grand_prix,11,Pierre Gasly,Alpine F1 Team,12,12,12,Lapped
+hungarian_grand_prix,11,Franco Colapinto,Alpine F1 Team,15,13,13,Lapped
+hungarian_grand_prix,11,Lance Stroll,Aston Martin,13,20,20,Lapped
+hungarian_grand_prix,11,Fernando Alonso,Aston Martin,14,16,16,Lapped
+hungarian_grand_prix,11,Esteban Ocon,Haas F1 Team,16,15,15,Lapped
+hungarian_grand_prix,11,Oliver Bearman,Haas F1 Team,19,17,17,Lapped
+hungarian_grand_prix,11,Alexander Albon,Williams,17,19,19,Lapped
+hungarian_grand_prix,11,Carlos Sainz,Williams,18,18,18,Lapped
+hungarian_grand_prix,11,Sergio Pérez,Cadillac F1 Team,DNF,22,22,Retired
+hungarian_grand_prix,11,Valtteri Bottas,Cadillac F1 Team,DNF,21,21,Retired
+dutch_grand_prix,12,Lando Norris,McLaren,1,1,1,Finished
+dutch_grand_prix,12,Oscar Piastri,McLaren,6,4,4,Finished
+dutch_grand_prix,12,Andrea Kimi Antonelli,Mercedes,2,3,3,Finished
+dutch_grand_prix,12,George Russell,Mercedes,3,2,2,Finished
+dutch_grand_prix,12,Lewis Hamilton,Ferrari,4,5,5,Finished
+dutch_grand_prix,12,Charles Leclerc,Ferrari,5,6,6,Finished
+dutch_grand_prix,12,Max Verstappen,Red Bull,DNF,7,7,Retired
+dutch_grand_prix,12,Liam Lawson,Red Bull,7,8,8,Finished
+dutch_grand_prix,12,Nico Hülkenberg,Audi,8,13,13,Lapped
+dutch_grand_prix,12,Gabriel Bortoleto,Audi,13,9,9,Lapped
+dutch_grand_prix,12,Fernando Alonso,Aston Martin,9,18,18,Lapped
+dutch_grand_prix,12,Lance Stroll,Aston Martin,DNF,19,19,Retired
+dutch_grand_prix,12,Pierre Gasly,Alpine F1 Team,10,11,11,Lapped
+dutch_grand_prix,12,Franco Colapinto,Alpine F1 Team,14,14,14,Lapped
+dutch_grand_prix,12,Arvid Lindblad,RB F1 Team,12,10,10,Lapped
+dutch_grand_prix,12,Yuki Tsunoda,RB F1 Team,11,12,12,Lapped
+dutch_grand_prix,12,Sergio Pérez,Cadillac F1 Team,15,22,22,Lapped
+dutch_grand_prix,12,Valtteri Bottas,Cadillac F1 Team,DNF,21,21,Retired
+dutch_grand_prix,12,Carlos Sainz,Williams,16,17,17,Lapped
+dutch_grand_prix,12,Alexander Albon,Williams,DNF,16,16,Retired
+dutch_grand_prix,12,Esteban Ocon,Haas F1 Team,DNF,15,15,Retired
+dutch_grand_prix,12,Oliver Bearman,Haas F1 Team,DNF,20,20,Retired
+italian_grand_prix,13,Andrea Kimi Antonelli,Mercedes,1,19,7,Finished
+italian_grand_prix,13,George Russell,Mercedes,2,2,2,Finished
+italian_grand_prix,13,Max Verstappen,Red Bull,3,5,6,Finished
+italian_grand_prix,13,Liam Lawson,Red Bull,14,22,14,Finished
+italian_grand_prix,13,Lando Norris,McLaren,4,8,9,Finished
+italian_grand_prix,13,Oscar Piastri,McLaren,5,6,3,Finished
+italian_grand_prix,13,Lewis Hamilton,Ferrari,6,4,5,Finished
+italian_grand_prix,13,Charles Leclerc,Ferrari,DNF,3,4,Retired
+italian_grand_prix,13,Pierre Gasly,Alpine F1 Team,7,1,1,Finished
+italian_grand_prix,13,Franco Colapinto,Alpine F1 Team,9,7,8,Finished
+italian_grand_prix,13,Arvid Lindblad,RB F1 Team,8,9,10,Finished
+italian_grand_prix,13,Yuki Tsunoda,RB F1 Team,10,15,17,Finished
+italian_grand_prix,13,Gabriel Bortoleto,Audi,11,10,11,Finished
+italian_grand_prix,13,Nico Hülkenberg,Audi,12,12,13,Finished
+italian_grand_prix,13,Carlos Sainz,Williams,13,13,15,Finished
+italian_grand_prix,13,Alexander Albon,Williams,17,20,18,Lapped
+italian_grand_prix,13,Oliver Bearman,Haas F1 Team,15,11,12,Finished
+italian_grand_prix,13,Esteban Ocon,Haas F1 Team,16,14,16,Lapped
+italian_grand_prix,13,Sergio Pérez,Cadillac F1 Team,18,17,20,Lapped
+italian_grand_prix,13,Valtteri Bottas,Cadillac F1 Team,19,16,19,Lapped
+italian_grand_prix,13,Lance Stroll,Aston Martin,DNF,18,22,Retired
+italian_grand_prix,13,Fernando Alonso,Aston Martin,DNF,21,21,Retired
+spanish_grand_prix,14,Andrea Kimi Antonelli,Mercedes,1,2,2,Finished
+spanish_grand_prix,14,George Russell,Mercedes,5,6,6,Finished
+spanish_grand_prix,14,Max Verstappen,Red Bull,2,3,3,Finished
+spanish_grand_prix,14,Liam Lawson,Red Bull,6,8,8,Finished
+spanish_grand_prix,14,Lando Norris,McLaren,3,1,1,Finished
+spanish_grand_prix,14,Oscar Piastri,McLaren,8,7,7,Finished
+spanish_grand_prix,14,Charles Leclerc,Ferrari,4,5,5,Finished
+spanish_grand_prix,14,Lewis Hamilton,Ferrari,DNF,4,4,Retired
+spanish_grand_prix,14,Franco Colapinto,Alpine F1 Team,7,9,9,Finished
+spanish_grand_prix,14,Pierre Gasly,Alpine F1 Team,12,14,14,Lapped
+spanish_grand_prix,14,Arvid Lindblad,RB F1 Team,9,10,10,Lapped
+spanish_grand_prix,14,Yuki Tsunoda,RB F1 Team,14,15,15,Lapped
+spanish_grand_prix,14,Nico Hülkenberg,Audi,10,11,11,Lapped
+spanish_grand_prix,14,Gabriel Bortoleto,Audi,13,12,12,Lapped
+spanish_grand_prix,14,Esteban Ocon,Haas F1 Team,11,13,13,Lapped
+spanish_grand_prix,14,Oliver Bearman,Haas F1 Team,16,22,,Lapped
+spanish_grand_prix,14,Alexander Albon,Williams,15,16,16,Lapped
+spanish_grand_prix,14,Carlos Sainz,Williams,DNF,20,17,Retired
+spanish_grand_prix,14,Fernando Alonso,Aston Martin,17,17,18,Lapped
+spanish_grand_prix,14,Lance Stroll,Aston Martin,DNF,21,,Retired
+spanish_grand_prix,14,Valtteri Bottas,Cadillac F1 Team,18,19,20,Lapped
+spanish_grand_prix,14,Sergio Pérez,Cadillac F1 Team,DNF,18,19,Retired
+azerbaijan_grand_prix,15,George Russell,Mercedes,1,1,,Finished
+azerbaijan_grand_prix,15,Andrea Kimi Antonelli,Mercedes,5,16,,Finished
+azerbaijan_grand_prix,15,Max Verstappen,Red Bull,2,8,,Finished
+azerbaijan_grand_prix,15,Isack Hadjar,Red Bull,3,4,,Finished
+azerbaijan_grand_prix,15,Charles Leclerc,Ferrari,4,2,,Finished
+azerbaijan_grand_prix,15,Lewis Hamilton,Ferrari,6,6,,Finished
+azerbaijan_grand_prix,15,Arvid Lindblad,RB F1 Team,7,15,,Finished
+azerbaijan_grand_prix,15,Liam Lawson,RB F1 Team,12,11,,Finished
+azerbaijan_grand_prix,15,Esteban Ocon,Haas F1 Team,8,13,,Finished
+azerbaijan_grand_prix,15,Oliver Bearman,Haas F1 Team,9,10,,Finished
+azerbaijan_grand_prix,15,Carlos Sainz,Williams,10,14,,Finished
+azerbaijan_grand_prix,15,Alexander Albon,Williams,DNF,12,,Retired
+azerbaijan_grand_prix,15,Nico Hülkenberg,Audi,11,18,,Finished
+azerbaijan_grand_prix,15,Gabriel Bortoleto,Audi,15,17,,Finished
+azerbaijan_grand_prix,15,Oscar Piastri,McLaren,13,3,,Finished
+azerbaijan_grand_prix,15,Lando Norris,McLaren,DNF,5,,Retired
+azerbaijan_grand_prix,15,Sergio Pérez,Cadillac F1 Team,14,20,,Finished
+azerbaijan_grand_prix,15,Valtteri Bottas,Cadillac F1 Team,DNF,19,,Retired
+azerbaijan_grand_prix,15,Franco Colapinto,Alpine F1 Team,DNF,9,,Retired
+azerbaijan_grand_prix,15,Pierre Gasly,Alpine F1 Team,DNF,7,,Retired
+azerbaijan_grand_prix,15,Fernando Alonso,Aston Martin,DNF,21,,Retired
+azerbaijan_grand_prix,15,Lance Stroll,Aston Martin,DNF,22,,Retired
 bahrain_grand_prix_in_malaysia,16,Max Verstappen,Red Bull,1,,,
 bahrain_grand_prix_in_malaysia,16,Isack Hadjar,Red Bull,5,,,
 bahrain_grand_prix_in_malaysia,16,Andrea Kimi Antonelli,Mercedes,2,,,
